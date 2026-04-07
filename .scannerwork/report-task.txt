@@ -1,0 +1,6 @@
+projectKey=ecommerce11
+serverUrl=http://127.0.0.1:9000
+serverVersion=26.3.0.120487
+dashboardUrl=http://127.0.0.1:9000/dashboard?id=ecommerce11
+ceTaskId=712b3231-4c84-44c7-b549-6224dc8c6cf2
+ceTaskUrl=http://127.0.0.1:9000/api/ce/task?id=712b3231-4c84-44c7-b549-6224dc8c6cf2
